@@ -54,7 +54,7 @@ for size in ('6x4', '10x5'):
 axs[0].set_xlabel(r'due-date tightness factor $\kappa$')
 axs[0].set_ylabel('Mean per-instance gap (%)')
 axs[0].set_title('Due-date tightness sweep')
-axs[1].set_xlabel('weight ratio β/α; tick labels show (α, β)')
+axs[1].set_xlabel('weight ratio β/α')
 axs[1].set_title('Earliness/tardiness weight sweep')
 axs[1].set_ylabel('Mean per-instance gap (%)')
 axs[1].set_xscale('log')

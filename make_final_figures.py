@@ -138,7 +138,7 @@ for ax,key,title in zip(axs.flat,keys,titles):
     ax.grid(axis='x',alpha=.22); ax.grid(axis='y',visible=False)
     ax.margins(y=.08)
 fig.tight_layout(h_pad=1.2,w_pad=1.6)
-fig.savefig(os.path.join(F,'fig_repetitive.pdf'))
+fig.savefig(os.path.join(F,'fig_episodes.pdf'))
 plt.close(fig)
 
 print('generated',*[p for p in os.listdir(F) if p.endswith('.pdf')])
